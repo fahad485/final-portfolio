@@ -1,3 +1,7 @@
 {
-  "passwordHash": ""
+  "passwordHash": "83eb06f0615b191286a8cfed5441732c348e853c7eb47cd5d0c729a9d54f1169",
+  "salt": "f4629dad44db9052c4c0a90d092f69a1",
+  "kdf": "PBKDF2",
+  "iterations": 150000,
+  "version": 4
 }
